@@ -1,0 +1,10 @@
+# Valid cards from https://docs.stripe.com/testing
+4242424242424242|12|34|123
+378282246310005|01|25|123
+5555555555554444|06|28|123
+
+# Valid card from https://www.groundlabs.com/blog/anatomy-of-a-credit-card
+4417123456789113|01|25|123
+
+# Invalid card (Luhn invalid) from https://en.wikipedia.org/wiki/Luhn_algorithm
+49927398717|01|25|123
