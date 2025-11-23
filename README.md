@@ -16,6 +16,25 @@ This is a simple web-based tool for checking the validity of credit card numbers
 
 3. The tool will display the number of live, die, and unknown card numbers in real-time
 
+### Command-line Usage
+
+You can also use the `checker.py` script to validate credit card numbers from the command line.
+
+1.  Create a file with your credit card numbers, one per line, in the format `card_number|expiry_month|expiry_year|cvv`.
+2.  Run the script and pipe the file to its standard input:
+
+    ```bash
+    python checker.py < your_cards.txt
+    ```
+
+    Or, you can pipe the output of another command:
+
+    ```bash
+    cat your_cards.txt | python checker.py
+    ```
+
+The script will output only the valid ("live") credit card numbers.
+
 ## 💽 Where To Host :
 
 1. https://www.freehostia.com
